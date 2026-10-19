@@ -7,6 +7,30 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "title_bar": {
+    "show_menus": false
+  },
+  "tab_bar": {
+    "show": true
+  },
+  "terminal": {
+    "scrollbar": {
+      "show": "never"
+    },
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "button": true
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "line_endings_button": true,
+    "cursor_position_button": true,
+    "active_encoding_button": "non_utf8"
+  },
+  "project_panel": {
+    "button": true
+  },
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "theme": {
