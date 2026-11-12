@@ -2,10 +2,15 @@
 
 [language-server]
 codebook = { command = "codebook-lsp", args = ["serve"] }
-uwu_colors = { command = "uwu_colors" }   
 
 [language-server.gopls.config]
 gofumpt = true
+
+[language-server.hx-lsp]
+command = "hx-lsp"
+
+[language-server.hx-lsp.config]
+documentColor = true         # Enable document color
 
 ## Languages
 
@@ -22,4 +27,15 @@ language-servers = ["codebook", "gopls"]
 
 [[language]]
 name = "json"
-language-servers = [ "uwu_colors" ]
+language-servers = [ "hx-lsp" ]
+
+[[language]]
+name = "palette"
+scope = "source.palette"
+file-types = ["palette"] # Passe dies an deine Dateiendung an, z. B. ["gpl", "pal"]
+language-servers = ["hx-lsp"]
+
+[[language]]
+name = "bash"
+auto-format = true
+formatter = { command = "shfmt", args = ["-i", "2", "-ci"] }
